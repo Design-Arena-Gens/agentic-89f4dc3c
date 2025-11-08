@@ -915,3 +915,9 @@ config/database.yml
 *.zip
 
 # ===== END =====
+
+!package-lock.json
+!data/
+!data/pumps.json
+!lib/
+!lib/*.ts

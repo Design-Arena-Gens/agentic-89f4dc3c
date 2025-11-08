@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Wilo Stratos PICO 25/1-6",
+    "model": "Stratos PICO",
+    "max_flow_m3h": 3.0,
+    "max_head_kpa": 60,
+    "curve_ref": "wilo-stratos-pico"
+  },
+  {
+    "name": "Grundfos Alpha2 25-60",
+    "model": "Alpha2",
+    "max_flow_m3h": 3.5,
+    "max_head_kpa": 55,
+    "curve_ref": "grundfos-alpha2"
+  },
+  {
+    "name": "DAB Evosta 3 40-70",
+    "model": "Evosta 3",
+    "max_flow_m3h": 4.5,
+    "max_head_kpa": 65,
+    "curve_ref": "dab-evosta-3"
+  },
+  {
+    "name": "Lowara Ecocirc XL 25-80",
+    "model": "Ecocirc XL",
+    "max_flow_m3h": 6.0,
+    "max_head_kpa": 80,
+    "curve_ref": "lowara-ecocirc-xl"
+  }
+]
